@@ -5,7 +5,7 @@ export const SITE = {
   tagline: "Honest reviews of backyard wellness gear — hot tubs, saunas, and cold plunges.",
   description:
     "Honest reviews of hot tubs, saunas, cold plunges, and the wellness gear that turns a backyard into a recovery space.",
-  author: "The Yard Scout team",
+  author: "The Yard Scout",
   logoUrl: "/logo.svg",
   ogImage: "/og-default.svg",
   twitterHandle: "@theyardscout",
