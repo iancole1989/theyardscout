@@ -41,7 +41,6 @@
 /hot-sauna-near-me/                                         /outdoor-sauna/                                             301
 /low-emf-infrared-sauna/                                    /outdoor-sauna/                                             301
 /sauna-vs-steam-room/                                       /outdoor-sauna/                                             301
-/sun-home-saunas/                                           /outdoor-sauna/                                             301
 /barrel-sauna-costco/                                       /barrel-sauna/                                              301
 /clearlight-infrared-sauna-price/                           /outdoor-sauna/                                             301
 /wood-burning-sauna-stove/                                  /barrel-sauna/                                              301
@@ -59,11 +58,6 @@
 
 # ===== OFF-NICHE / NON-SAVABLE — REDIRECT TO HOME =====
 /massage-chair-reviews/                                     /                                                           301
-
-# ===== FORWARD REFERENCES (linked from new articles, not yet authored) =====
-# These slugs are linked from articles but not yet written — redirect to pillars.
-# Remove these as articles are authored.
-/best-inflatable-hot-tub/                                   /inflatable-hot-tub/                                        301
 
 # ===== CATEGORY ARCHIVE PAGES (legacy WP categories) =====
 /category/blow-up-hot-tub/                                  /inflatable-hot-tub/                                        301
